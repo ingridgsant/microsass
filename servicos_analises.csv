@@ -1,0 +1,3 @@
+id,cliente_nome,tipo_servico,data_solicitacao,status,responsavel,prioridade,observacoes,analise_id,analista,data_inicio,data_fim,resultado,nota
+1,João Silva,Registro,2025-10-01,pendente,Maria,2,"doc faltando",, , , , ,
+2,Maria Costa,Consulta,2025-10-05,em_analise,Paulo,1,"urgente",101,Paulo,2025-10-06,2025-10-06,"ok",5
